@@ -1,7 +1,5 @@
 print('Version inicial del sistema')
 print('Moduulo de Login agregado')
 print('Moduulo de Registro de usuarios')
-print('Moduulo de Dashboard principalalal')
-print('Moduulo de generación de reportes masivos que reportean lo que debe reportarse')
-print('Moduulo de notificacionez')
-print('Moduulo de Dashboard principalalal')
+
+
